@@ -96,7 +96,7 @@ export const services: Service[] = [
     title: 'Formação Cuidar com Ervas',
     description: 'Formação Cuidar com Ervas.',
     image: '/images/app-cuidar-com-ervas-oregano.jpg',
-    ctaLabel: 'Acessar',
+    ctaLabel: 'Saber mais',
     ctaHref: 'https://formacao-cuidarcomervas.massixa.com/',
   },
   {
