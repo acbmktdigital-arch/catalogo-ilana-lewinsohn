@@ -2,6 +2,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { notFound } from 'next/navigation'
 import ServiceCard from '@/components/ui/ServiceCard'
+import ContactSection from '@/components/sections/ContactSection'
 import { categorias, servicosDaCategoria } from '@/lib/categorias'
 import { siteConfig } from '@/lib/content'
 
@@ -58,6 +59,10 @@ export default function CategoriaPagina({ slug }: { slug: string }) {
           <ServiceCard key={service.id} service={service} />
         ))}
       </section>
+
+      {/* O mesmo convite para o grupo de cursos da home, repetido em cada bloco
+          (pedido da Vera em 14/12/2026). */}
+      <ContactSection />
 
       <footer className="pt-6 pb-10 text-center">
         <Link
