@@ -105,7 +105,7 @@ export const services: Service[] = [
     title: 'Aplicativo Cuidar com Ervas',
     description: 'O aplicativo Cuidar com Ervas.',
     image: '/images/app-cuidar-com-ervas-herbario.jpg',
-    ctaLabel: 'Acessar o app',
+    ctaLabel: 'Saber mais',
     ctaHref: 'https://go.hotmart.com/E108961454B',
   },
   {
