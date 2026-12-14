@@ -87,7 +87,7 @@ export const services: Service[] = [
     title: 'Imersão Gravada',
     description: 'Imersão Cuidar com Ervas, gravada.',
     image: '/images/ervas-imersao-ao-vivo-card.jpg',
-    ctaLabel: 'Acessar',
+    ctaLabel: 'Saber mais',
     ctaHref: 'https://massixa.com/',
   },
   {
