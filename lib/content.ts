@@ -106,7 +106,7 @@ export const services: Service[] = [
     description: 'O aplicativo Cuidar com Ervas.',
     image: '/images/app-cuidar-com-ervas-oregano.jpg',
     ctaLabel: 'Acessar o app',
-    ctaHref: 'https://cuidarcomervas.massixa.com/login',
+    ctaHref: 'https://go.hotmart.com/E108961454B',
   },
   {
     id: 'massixa-essencial',
