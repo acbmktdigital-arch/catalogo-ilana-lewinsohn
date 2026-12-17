@@ -37,7 +37,7 @@ export const categorias: Categoria[] = [
     slug: 'cuidar-com-ervas',
     titulo: 'Cuidar com Ervas',
     descricao: 'Imersão gravada, formação e o aplicativo Cuidar com Ervas.',
-    imagem: '/images/toque-da-jurema.jpg',
+    imagem: '/images/cuidar-com-ervas-tigelas-card.jpg',
     servicos: ['ervas-imersao-gravada', 'ervas-formacao', 'ervas-aplicativo'],
   },
   {
